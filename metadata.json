@@ -1,0 +1,6 @@
+{
+  "name": "Dark Knight: Gotham Patrol",
+  "description": "A gothic noir 2D rooftop action brawler with cape gliding, grapple hooks, batarangs, combo combat, counters, and wave bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
